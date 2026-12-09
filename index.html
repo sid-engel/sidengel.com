@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sidney Engel | Systems Engineer, Denver</title>
+<meta name="description" content="Sidney Engel, systems engineer in Denver, Colorado. Owner and Lead Engineer at Engel Tech. Managed IT, networking, and security since 2018.">
+<meta name="theme-color" content="#1A2213">
+<meta property="og:title" content="Sidney Engel | Systems Engineer">
+<meta property="og:description" content="Owner and Lead Engineer at Engel Tech. Managed IT, networking, and security in Denver.">
+<meta property="og:url" content="https://sidengel.com/">
+<meta property="og:type" content="profile">
+<meta property="og:image" content="https://sidengel.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://sidengel.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231A2213'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' fill='%23A8BC8A' text-anchor='middle'%3ESE%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sidney Engel",
+  "url": "https://sidengel.com/",
+  "image": "https://sidengel.com/img/sid.jpg",
+  "jobTitle": "Owner and Lead Engineer",
+  "worksFor": { "@type": "Organization", "name": "Engel Tech", "url": "https://engeltech.us" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Denver", "addressRegion": "CO", "addressCountry": "US" },
+  "sameAs": ["https://www.linkedin.com/in/sidney-engel", "https://engeltech.us"]
+}
+</script>
+<style>
+  :root {
+    /* Inverse of the Engel Tech palette */
+    --bg: #1A2213;
+    --bg-deep: #141B0F;
+    --surface: #243019;
+    --surface-hi: #2C3A1F;
+    --heading: #F3F0DF;
+    --text: #E5E1CC;
+    --accent: #A8BC8A;
+    --rule: #6D8259;
+    --subtle: #9A9682;
+    --display: "Be Vietnam Pro", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background: var(--bg); scroll-behavior: smooth; }
+  body {
+    font-family: Arial, "Liberation Sans", Helvetica, sans-serif;
+    color: var(--text);
+    background:
+      radial-gradient(ellipse 900px 520px at 78% -8%, rgba(168,188,138,.13), transparent 70%),
+      linear-gradient(rgba(109,130,89,.07) 1px, transparent 1px) 0 0 / 100% 44px,
+      var(--bg);
+    line-height: 1.6;
+    font-size: 17px;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .topbar { height: 6px; background: linear-gradient(90deg, var(--rule), var(--accent), var(--rule)); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 32px; }
+
+  /* Nav */
+  nav.site { display: flex; justify-content: space-between; align-items: center; padding: 26px 0; }
+  .mark { font-family: var(--display); font-weight: 600; font-size: 15px; letter-spacing: .14em; color: var(--accent); text-decoration: none; text-transform: uppercase; }
+  nav.site ul { list-style: none; display: flex; gap: 28px; }
+  nav.site a.nl { color: var(--subtle); text-decoration: none; font-size: 14px; letter-spacing: .04em; transition: color .2s; }
+  nav.site a.nl:hover, nav.site a.nl:focus-visible { color: var(--heading); }
+
+  /* Hero */
+  .hero { display: grid; grid-template-columns: 300px 1fr; gap: 64px; align-items: center; padding: 56px 0 72px; }
+  .portrait { position: relative; width: 300px; aspect-ratio: 1; }
+  .portrait::before {
+    content: ""; position: absolute; inset: -14px; border-radius: 50%;
+    border: 2px dashed var(--rule); animation: spin 60s linear infinite;
+  }
+  .portrait::after {
+    content: ""; position: absolute; right: 18px; bottom: 22px; width: 22px; height: 22px;
+    background: var(--accent); border: 5px solid var(--bg); border-radius: 50%;
+  }
+  .portrait img {
+    width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block;
+    border: 5px solid var(--accent);
+    box-shadow: 0 0 0 10px var(--bg), 0 24px 60px rgba(0,0,0,.45);
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); display: flex; align-items: center; gap: 12px; }
+  .eyebrow::before { content: ""; width: 32px; height: 3px; background: var(--accent); }
+  h1 {
+    font-family: var(--display); font-weight: 300;
+    font-size: clamp(46px, 7vw, 78px); line-height: 1.02; letter-spacing: -0.02em;
+    color: var(--heading); margin: 16px 0 18px;
+  }
+  h1 b { font-weight: 600; color: var(--accent); }
+  .lede { font-size: 19px; max-width: 560px; color: var(--text); }
+  .lede strong { color: var(--heading); }
+  .cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 12px 17px; font-size: 15px; font-weight: 700; text-decoration: none;
+    border: 2px solid var(--accent); transition: transform .15s, background .2s, color .2s;
+  }
+  .btn svg { width: 18px; height: 18px; flex: none; }
+  .btn.primary { background: var(--accent); color: var(--bg-deep); }
+  .btn.primary:hover, .btn.primary:focus-visible { background: var(--heading); border-color: var(--heading); transform: translateY(-2px); }
+  .btn.ghost { color: var(--heading); }
+  .btn.ghost:hover, .btn.ghost:focus-visible { background: var(--surface); transform: translateY(-2px); }
+
+  /* Stats */
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 3px solid var(--rule); border-bottom: 1px solid var(--surface-hi); margin-bottom: 96px; }
+  .stat { padding: 26px 24px; border-right: 1px solid var(--surface-hi); }
+  .stat:last-child { border-right: 0; }
+  .stat .n { font-family: var(--display); font-weight: 600; font-size: 42px; line-height: 1; color: var(--heading); }
+  .stat .n span { color: var(--accent); }
+  .stat .l { margin-top: 10px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--subtle); }
+
+  /* Sections */
+  section.block { display: grid; grid-template-columns: 220px 1fr; gap: 48px; margin-bottom: 96px; }
+  .sec-head { position: sticky; top: 32px; align-self: start; }
+  .sec-num { font-family: var(--display); font-weight: 300; font-size: 56px; line-height: 1; color: var(--surface-hi); }
+  .sec-head h2 { font-size: 13px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); margin-top: 8px; }
+  .sec-head p { color: var(--subtle); font-size: 14px; margin-top: 10px; line-height: 1.5; }
+
+  /* About */
+  .about-text p { font-size: 18px; line-height: 1.7; color: var(--text); max-width: 620px; }
+  .about-text p + p { margin-top: 16px; }
+  .interests { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 32px; }
+  .int { display: flex; gap: 16px; align-items: flex-start; padding: 18px 20px; background: var(--surface); text-decoration: none; border-bottom: 3px solid transparent; transition: border-color .2s, transform .2s; }
+  a.int:hover, a.int:focus-visible { border-bottom-color: var(--accent); transform: translateY(-3px); }
+  .int svg { width: 30px; height: 30px; flex: none; stroke: var(--accent); fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; margin-top: 2px; }
+  .int h3 { color: var(--heading); font-size: 16px; }
+  .int p { color: var(--subtle); font-size: 14px; line-height: 1.45; margin-top: 3px; }
+
+  /* Timeline */
+  .timeline { list-style: none; position: relative; }
+  .timeline::before { content: ""; position: absolute; left: 6px; top: 10px; bottom: 10px; width: 2px; background: linear-gradient(var(--accent), var(--rule) 30%, var(--surface-hi)); }
+  .tl { position: relative; padding: 0 0 34px 44px; }
+  .tl:last-child { padding-bottom: 0; }
+  .tl::before { content: ""; position: absolute; left: 0; top: 7px; width: 14px; height: 14px; background: var(--bg); border: 3px solid var(--rule); }
+  .tl::before { z-index: 1; }
+  .tl.now::before { background: var(--accent); border-color: var(--accent); animation: beacon 1.8s ease-out infinite; }
+  @keyframes beacon {
+    0%   { box-shadow: 0 0 0 0 rgba(168,188,138,.75); background: var(--heading); border-color: var(--heading); }
+    35%  { background: var(--accent); border-color: var(--accent); }
+    70%  { box-shadow: 0 0 0 12px rgba(168,188,138,0); }
+    100% { box-shadow: 0 0 0 0 rgba(168,188,138,0); background: var(--accent); border-color: var(--accent); }
+  }
+  .tl-top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+  .tl h3 { font-size: 19px; color: var(--heading); font-weight: 700; line-height: 1.35; }
+  .tl .co { color: var(--accent); font-weight: 700; font-size: 15px; letter-spacing: .02em; }
+  .tl .meta { color: var(--subtle); font-size: 14px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .badge { display: inline-block; margin-left: 10px; padding: 2px 9px; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; background: var(--accent); color: var(--bg-deep); vertical-align: 3px; }
+  .roles { list-style: none; margin-top: 12px; background: var(--surface); border-left: 3px solid var(--rule); }
+  .roles li { display: flex; justify-content: space-between; gap: 16px; padding: 10px 16px; font-size: 15px; color: var(--heading); }
+  .roles li + li { border-top: 1px solid var(--bg); }
+  .roles li span { color: var(--subtle); font-size: 14px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .roles .step { color: var(--accent); font-weight: 700; margin-right: 8px; }
+
+  /* Cert cards */
+  .cert-groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .cg { background: var(--surface); padding: 22px 22px 18px; border-top: 3px solid var(--accent); }
+  .cg h3 { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--subtle); margin-bottom: 14px; }
+  .cg ul { list-style: none; }
+  .cg li { padding: 7px 0 7px 26px; position: relative; color: var(--heading); font-size: 15px; }
+  .cg li::before {
+    content: ""; position: absolute; left: 0; top: 11px; width: 14px; height: 14px;
+    background: no-repeat center / 14px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 8.5l4 4 8-9' fill='none' stroke='%23A8BC8A' stroke-width='2.4'/%3E%3C/svg%3E");
+  }
+
+  /* Focus tiles */
+  .tiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .tile { padding: 22px; border: 1px solid var(--surface-hi); background: linear-gradient(160deg, var(--surface), transparent 85%); transition: border-color .2s, transform .2s; }
+  .tile:hover { border-color: var(--rule); transform: translateY(-3px); }
+  .tile svg { width: 28px; height: 28px; stroke: var(--accent); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .tile h3 { color: var(--heading); font-size: 17px; margin: 12px 0 4px; }
+  .tile p { color: var(--subtle); font-size: 14px; line-height: 1.5; }
+
+  /* GitHub */
+  .repos { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .repo { display: flex; flex-direction: column; padding: 20px 22px; background: var(--surface); border-left: 3px solid var(--rule); text-decoration: none; transition: border-color .2s, transform .2s, background .2s; min-height: 150px; }
+  .repo:hover, .repo:focus-visible { border-left-color: var(--accent); background: var(--surface-hi); transform: translateY(-3px); }
+  .repo h3 { color: var(--heading); font-size: 16px; font-weight: 700; display: flex; align-items: center; gap: 8px; word-break: break-word; }
+  .repo h3::before { content: ""; width: 14px; height: 14px; flex: none; background: no-repeat center / 14px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23A8BC8A' d='M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 010-1.5h1.75v-2h-8a1 1 0 00-.71 1.71.75.75 0 01-1.06 1.06A2.5 2.5 0 012 11.5zm10.5-1h-8a1 1 0 00-1 1v6.71A2.5 2.5 0 014.5 9h8z'/%3E%3C/svg%3E"); }
+  .repo p { color: var(--text); font-size: 14px; line-height: 1.5; margin: 8px 0 14px; flex: 1; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .repo .rm { display: flex; gap: 16px; font-size: 13px; color: var(--subtle); align-items: center; }
+  .repo .lang::before { content: ""; display: inline-block; width: 9px; height: 9px; background: var(--accent); margin-right: 6px; }
+  .repo.skel { background: linear-gradient(90deg, var(--surface) 0%, var(--surface-hi) 50%, var(--surface) 100%) 0 0 / 200% 100%; animation: shimmer 1.4s linear infinite; }
+  @keyframes shimmer { to { background-position: -200% 0; } }
+
+  .gh-feed { margin-top: 20px; border: 1px solid var(--surface-hi); }
+  .gh-feed-head { display: flex; align-items: center; gap: 10px; padding: 14px 18px; font-size: 12px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--subtle); border-bottom: 1px solid var(--surface-hi); }
+  .gh-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 0 rgba(168,188,138,.6); animation: pulse 2s infinite; }
+  @keyframes pulse { 70% { box-shadow: 0 0 0 8px rgba(168,188,138,0); } 100% { box-shadow: 0 0 0 0 rgba(168,188,138,0); } }
+  .gh-all { margin-left: auto; color: var(--accent); text-decoration: none; letter-spacing: .04em; text-transform: none; font-weight: 400; font-size: 13px; }
+  #gh-commits { list-style: none; }
+  #gh-commits li { display: grid; grid-template-columns: 74px 1fr auto; gap: 14px; align-items: baseline; padding: 11px 18px; font-size: 14px; }
+  #gh-commits li + li { border-top: 1px solid var(--surface); }
+  #gh-commits li.muted { display: block; color: var(--subtle); }
+  #gh-commits .sha { font-family: Consolas, "Liberation Mono", monospace; font-size: 13px; color: var(--accent); text-decoration: none; }
+  #gh-commits .msg { color: var(--heading); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #gh-commits .msg small { color: var(--subtle); margin-left: 8px; font-size: 13px; }
+  #gh-commits time { color: var(--subtle); font-size: 13px; white-space: nowrap; }
+
+  /* Patent + education */
+  .patent { display: flex; gap: 22px; align-items: center; background: var(--surface); border-left: 6px solid var(--accent); padding: 26px 28px; }
+  .patent svg { width: 44px; height: 44px; flex: none; stroke: var(--accent); fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .patent .k { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--subtle); }
+  .patent .t { font-size: 20px; color: var(--heading); font-weight: 700; margin-top: 2px; }
+  .edu { list-style: none; margin-top: 28px; }
+  .edu li { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--surface-hi); flex-wrap: wrap; }
+  .edu strong { color: var(--heading); }
+  .edu span { color: var(--subtle); font-size: 14px; }
+
+  /* Closing band */
+  .band {
+    margin: 0 0 64px; padding: 48px; display: grid; grid-template-columns: 1fr auto; gap: 32px; align-items: center;
+    background: linear-gradient(120deg, var(--surface-hi), var(--surface)); border: 1px solid var(--rule); position: relative; overflow: hidden;
+  }
+  .band::after { content: ""; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px; border: 2px dashed rgba(168,188,138,.25); border-radius: 50%; }
+  .band h2 { font-family: var(--display); font-weight: 300; font-size: 34px; color: var(--heading); line-height: 1.15; }
+  .band h2 b { font-weight: 600; color: var(--accent); }
+  .band p { color: var(--text); margin-top: 8px; }
+
+  footer { border-top: 3px solid var(--rule); padding: 24px 0 48px; color: var(--subtle); font-size: 14px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+  footer a { color: var(--accent); text-decoration: none; }
+
+  /* Entrance */
+  .rise { animation: rise .7s cubic-bezier(.2,.7,.2,1) both; }
+  .d1 { animation-delay: .08s; } .d2 { animation-delay: .16s; } .d3 { animation-delay: .24s; } .d4 { animation-delay: .32s; }
+  @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    html { scroll-behavior: auto; }
+  }
+
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr; gap: 44px; padding-top: 32px; text-align: left; }
+    .portrait { width: 220px; margin-left: 14px; }
+    .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .stat:nth-child(2) { border-right: 0; }
+    .stat:nth-child(-n+2) { border-bottom: 1px solid var(--surface-hi); }
+    section.block { grid-template-columns: 1fr; gap: 24px; }
+    .sec-head { position: static; display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+    .sec-head p { flex-basis: 100%; margin-top: 0; }
+    .sec-num { font-size: 40px; }
+    .cert-groups { grid-template-columns: 1fr; }
+    .band { grid-template-columns: 1fr; padding: 32px; }
+  }
+  @media (max-width: 560px) {
+    .wrap { padding: 0 20px; }
+    nav.site ul { display: none; }
+    .tiles, .repos, .interests { grid-template-columns: 1fr; }
+    #gh-commits li { grid-template-columns: 1fr auto; }
+    #gh-commits .sha { display: none; }
+    .roles li { flex-direction: column; gap: 0; }
+    .tl { padding-left: 36px; }
+    .stat { padding: 20px 16px; }
+    .stat .n { font-size: 30px; }
+    .stat .n.sm { font-size: 22px; }
+    .stat .l { letter-spacing: .04em; font-size: 12px; }
+  }
+</style>
+</head>
+<body>
+<div class="topbar"></div>
+<div class="wrap">
+
+  <nav class="site" aria-label="Site">
+    <a class="mark" href="#top">Sidney Engel</a>
+    <ul>
+      <li><a class="nl" href="#about">About</a></li>
+      <li><a class="nl" href="#experience">Experience</a></li>
+      <li><a class="nl" href="#certifications">Certifications</a></li>
+      <li><a class="nl" href="#focus">Focus</a></li>
+      <li><a class="nl" href="#code">Code</a></li>
+      <li><a class="nl" href="/astro/">Astro</a></li>
+      <li><a class="nl" href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="portrait rise">
+      <img src="img/sid.jpg" srcset="img/sid.webp 560w" sizes="300px" width="560" height="560" alt="Sidney Engel">
+    </div>
+    <div>
+      <p class="eyebrow rise d1">Systems Engineer · Denver, CO</p>
+      <h1 class="rise d2">Sidney <b>Engel</b></h1>
+      <p class="lede rise d3">Owner and Lead Engineer at <strong>Engel Tech</strong>. I've worked in managed IT since 2018, from the NOC and SOC floor in Tampa to senior engineering roles at Denver MSPs. Now I run my own practice keeping small businesses along the Front Range secure and online.</p>
+      <div class="cta rise d4">
+        <a class="btn primary" href="mailto:me@sidengel.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14"/><path d="M3 7l9 6 9-6"/></svg>
+          Email me
+        </a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/sidney-engel" rel="me">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.01 5 2.5 2.5 0 01.01-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.5-2.25 3.1V21H9z"/></svg>
+          LinkedIn
+        </a>
+        <a class="btn ghost" href="https://github.com/sid-engel" rel="me">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 00-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 015.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0012 .5z"/></svg>
+          GitHub
+        </a>
+        <a class="btn ghost" href="/astro/">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 2.3L22 19l-2.3.7L19 22l-.7-2.3L16 19l2.3-.7z"/></svg>
+          Astro Gallery
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="stats" role="list">
+    <div class="stat" role="listitem"><div class="n">2018</div><div class="l">In managed IT since</div></div>
+    <div class="stat" role="listitem"><div class="n">10</div><div class="l">Certifications</div></div>
+    <div class="stat" role="listitem"><div class="n sm">NOC<span>→</span>Owner</div><div class="l">Career path</div></div>
+    <div class="stat" role="listitem"><div class="n">1</div><div class="l">Patent</div></div>
+  </div>
+
+  <section class="block" id="about" aria-labelledby="h-about">
+    <div class="sec-head">
+      <div class="sec-num">01</div>
+      <h2 id="h-about">About</h2>
+      <p>The non-résumé part.</p>
+    </div>
+    <div class="about">
+      <div class="about-text">
+        <p>I'm from Tampa, Florida, where I landed my first real IT job on a NOC floor. Denver was only supposed to be a stop for work, but the tech scene here pulled me in and never let go. These days I run my own shop.</p>
+        <p>I've always needed to know how things work, usually by taking them apart first. That habit built my career, and it's behind nearly every side project I have.</p>
+        <p>After hours you'll find me outside with a camera pointed at the night sky, decoding radio signals most people don't know are out there, or keeping an eye on a 3D print. Most of it lands on GitHub sooner or later.</p>
+      </div>
+      <div class="interests">
+        <a class="int" href="/astro/">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M3 12h2M19 12h2M12 3v2M12 19v2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></svg>
+          <div><h3>Astrophotography</h3><p>Night sky, deep sky, too much gear. See the gallery →</p></div>
+        </a>
+        <a class="int" href="https://github.com/sid-engel/Walkie-Bud">
+          <svg viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="15" rx="1"/><path d="M14 7V2M10 12h4M10 15h4M10 18h4"/></svg>
+          <div><h3>Radio</h3><p>APRS, NOAA alerts, airband. Built Walkie-Bud to decode it all →</p></div>
+        </a>
+        <div class="int">
+          <svg viewBox="0 0 24 24"><path d="M4 20h16M6 20V9l6-5 6 5v11"/><path d="M9 20v-6h6v6"/></svg>
+          <div><h3>3D Printing</h3><p>Functional prints, stands, mounts, and fixes for things around the house.</p></div>
+        </div>
+        <a class="int" href="https://github.com/sid-engel/dotfiles">
+          <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16"/><path d="M6 9l3 3-3 3M12 15h5"/></svg>
+          <div><h3>Linux Desktop</h3><p>Daily driving Omarchy and endlessly tweaking it →</p></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="experience" aria-labelledby="h-exp">
+    <div class="sec-head">
+      <div class="sec-num">02</div>
+      <h2 id="h-exp">Experience</h2>
+      <p>Tier 1 to owner, all in the MSP world.</p>
+    </div>
+    <ol class="timeline">
+      <li class="tl now">
+        <div class="tl-top"><h3>Owner and Lead Engineer <span class="badge">Current</span></h3><span class="meta">Oct 2025 – Present</span></div>
+        <div class="co">Engel Tech · Colorado</div>
+      </li>
+      <li class="tl">
+        <div class="tl-top"><h3>Systems Engineer</h3><span class="meta">Jun 2025 – Feb 2026</span></div>
+        <div class="co">CMIT Solutions · Denver, CO</div>
+      </li>
+      <li class="tl">
+        <div class="tl-top"><h3>Systems Engineer</h3><span class="meta">Aug 2024 – Jun 2025</span></div>
+        <div class="co">AVAJEN, LLC · Denver, CO</div>
+      </li>
+      <li class="tl">
+        <div class="tl-top"><h3>Service Engineer</h3><span class="meta">Apr 2024 – Jul 2024</span></div>
+        <div class="co">Anchor Network Solutions</div>
+      </li>
+      <li class="tl">
+        <div class="tl-top"><h3>Senior Systems Engineer</h3><span class="meta">Apr 2023 – Feb 2024</span></div>
+        <div class="co">TeamLogic IT of Denver · Denver, CO</div>
+      </li>
+      <li class="tl">
+        <div class="tl-top"><h3>machineLOGIC</h3><span class="meta">Aug 2020 – Apr 2023</span></div>
+        <div class="co">Managed IT Service Provider · Denver, CO</div>
+        <ul class="roles">
+          <li><div><span class="step">T3</span>Systems Administrator</div><span>May 2022 – Apr 2023</span></li>
+          <li><div><span class="step">T2</span>Automations Technician</div><span>Jul 2021 – May 2022</span></li>
+          <li><div><span class="step">T1</span>Technician</div><span>Aug 2020 – Jul 2021</span></li>
+        </ul>
+      </li>
+      <li class="tl">
+        <div class="tl-top"><h3>NetWolves</h3><span class="meta">Nov 2018 – Aug 2020</span></div>
+        <div class="co">Tampa, FL</div>
+        <ul class="roles">
+          <li><div>SOC Technician</div><span>Feb 2020 – Aug 2020</span></li>
+          <li><div>NOC Technician</div><span>Nov 2018 – Feb 2020</span></li>
+        </ul>
+      </li>
+      <li class="tl">
+        <div class="tl-top"><h3>Cellular Repair Technician</h3><span class="meta">Sep 2017 – Nov 2018</span></div>
+        <div class="co">Self Employed · Tampa, FL</div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="block" id="certifications" aria-labelledby="h-cert">
+    <div class="sec-head">
+      <div class="sec-num">03</div>
+      <h2 id="h-cert">Certifications</h2>
+      <p>Industry and vendor credentials.</p>
+    </div>
+    <div class="cert-groups">
+      <div class="cg">
+        <h3>CompTIA</h3>
+        <ul><li>A+</li><li>Network+</li><li>Security+</li></ul>
+      </div>
+      <div class="cg">
+        <h3>TestOut</h3>
+        <ul><li>PC Pro</li><li>Network Pro</li><li>Security Pro</li></ul>
+      </div>
+      <div class="cg">
+        <h3>Platform &amp; Compliance</h3>
+        <ul><li>Microsoft 365 Fundamentals</li><li>Linux Essentials</li><li>IT Glue Certified Technician</li><li>HIPAA Certified</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="focus" aria-labelledby="h-focus">
+    <div class="sec-head">
+      <div class="sec-num">04</div>
+      <h2 id="h-focus">Focus</h2>
+      <p>What I work on day to day.</p>
+    </div>
+    <div class="tiles">
+      <div class="tile">
+        <svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="5"/><rect x="2" y="17" width="6" height="5"/><rect x="16" y="17" width="6" height="5"/><path d="M12 7v5M5 17v-3h14v3"/></svg>
+        <h3>Networking</h3><p>UniFi, routing, switching, wireless.</p>
+      </div>
+      <div class="tile">
+        <svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M9 12l2 2 4-4"/></svg>
+        <h3>Network Security</h3><p>Endpoint protection, hardening, monitoring.</p>
+      </div>
+      <div class="tile">
+        <svg viewBox="0 0 24 24"><path d="M7 18a4 4 0 010-8 5.5 5.5 0 0110.6-1.5A4.5 4.5 0 0117.5 18z"/></svg>
+        <h3>Cloud and Identity</h3><p>Microsoft 365, Entra ID.</p>
+      </div>
+      <div class="tile">
+        <svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+        <h3>Backup and Recovery</h3><p>MSP360, Backblaze.</p>
+      </div>
+      <div class="tile">
+        <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16"/><path d="M6 9l3 3-3 3M12 15h5"/></svg>
+        <h3>Linux</h3><p>Servers, tooling, day-to-day driver.</p>
+      </div>
+      <div class="tile">
+        <svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
+        <h3>Automation</h3><p>Scripting and RMM automation.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="code" aria-labelledby="h-code">
+    <div class="sec-head">
+      <div class="sec-num">05</div>
+      <h2 id="h-code">Code</h2>
+      <p>Live from GitHub. Side projects, scripts, and tools.</p>
+    </div>
+    <div class="gh">
+      <div class="repos" id="gh-repos" aria-live="polite">
+        <div class="repo skel"></div><div class="repo skel"></div><div class="repo skel"></div><div class="repo skel"></div>
+      </div>
+      <div class="gh-feed">
+        <div class="gh-feed-head">
+          <span class="gh-dot"></span> Recent commits
+          <a href="https://github.com/sid-engel" class="gh-all">github.com/sid-engel →</a>
+        </div>
+        <ol id="gh-commits"><li class="muted">Loading activity…</li></ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="more" aria-labelledby="h-more">
+    <div class="sec-head">
+      <div class="sec-num">06</div>
+      <h2 id="h-more">Patent &amp; Education</h2>
+    </div>
+    <div>
+      <div class="patent">
+        <svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><rect x="8.5" y="5" width="7" height="5"/><path d="M10 7.5h4M11 15h2M11 18h2"/></svg>
+        <div><div class="k">Patent</div><div class="t">Rechargeable TOTP/2FA device with display</div></div>
+      </div>
+      <ul class="edu">
+        <li><div><strong>D G Erwin Technical Center</strong>, Computer Science</div><span>2018 – 2019</span></li>
+        <li><div><strong>Arapahoe High School</strong>, High School Diploma</div><span>2014 – 2017</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <aside class="band" id="contact" aria-label="Contact">
+    <div>
+      <h2>Need IT that <b>just works?</b></h2>
+      <p>Engel Tech provides managed IT for Denver small businesses.</p>
+    </div>
+    <div class="cta" style="margin-top:0">
+      <a class="btn primary" href="https://engeltech.us">Visit Engel Tech</a>
+      <a class="btn ghost" href="mailto:me@sidengel.com">me@sidengel.com</a>
+    </div>
+  </aside>
+
+  <footer>
+    <span>© 2026 Sidney Engel</span>
+    <span>Denver, Colorado · <a href="https://engeltech.us">engeltech.us</a></span>
+  </footer>
+</div>
+<script>
+(function () {
+  var USER = "sid-engel", API = "https://api.github.com", KEY = "gh-feed-v1", TTL = 30 * 60 * 1000;
+  var reposEl = document.getElementById("gh-repos"), commitsEl = document.getElementById("gh-commits");
+
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function ago(iso) {
+    var s = (Date.now() - new Date(iso)) / 1000, u = [["y", 31536000], ["mo", 2592000], ["w", 604800], ["d", 86400], ["h", 3600], ["m", 60]];
+    for (var i = 0; i < u.length; i++) if (s >= u[i][1]) return Math.floor(s / u[i][1]) + u[i][0] + " ago";
+    return "just now";
+  }
+  function get(path) {
+    return fetch(API + path, { headers: { Accept: "application/vnd.github+json" } })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+  }
+
+  function render(d) {
+    reposEl.textContent = "";
+    d.repos.forEach(function (r) {
+      var a = el("a", "repo"); a.href = r.url;
+      a.appendChild(el("h3", null, r.name));
+      a.appendChild(el("p", null, r.desc || "No description."));
+      var m = el("div", "rm");
+      if (r.lang) m.appendChild(el("span", "lang", r.lang));
+      m.appendChild(el("span", null, "Updated " + ago(r.pushed)));
+      a.appendChild(m);
+      reposEl.appendChild(a);
+    });
+    commitsEl.textContent = "";
+    if (!d.commits.length) { commitsEl.appendChild(el("li", "muted", "No recent public commits.")); return; }
+    d.commits.forEach(function (c) {
+      var li = el("li"), sha = el("a", "sha", c.sha.slice(0, 7)); sha.href = c.url;
+      var msg = el("span", "msg", c.msg); msg.appendChild(el("small", null, c.repo));
+      var t = el("time", null, ago(c.date)); t.dateTime = c.date;
+      li.appendChild(sha); li.appendChild(msg); li.appendChild(t);
+      commitsEl.appendChild(li);
+    });
+  }
+
+  function fail() {
+    reposEl.textContent = "";
+    var a = el("a", "repo"); a.href = "https://github.com/" + USER;
+    a.appendChild(el("h3", null, USER));
+    a.appendChild(el("p", null, "GitHub feed is taking a break. See everything on my profile."));
+    reposEl.appendChild(a);
+    commitsEl.textContent = "";
+    commitsEl.appendChild(el("li", "muted", "Couldn't reach GitHub right now."));
+  }
+
+  try {
+    var cached = JSON.parse(localStorage.getItem(KEY) || "null");
+    if (cached && Date.now() - cached.t < TTL) { render(cached.d); return; }
+  } catch (e) {}
+
+  get("/users/" + USER + "/repos?sort=pushed&per_page=12").then(function (list) {
+    var repos = list.filter(function (r) { return !r.fork && !r.archived; }).slice(0, 4);
+    return Promise.all(repos.slice(0, 3).map(function (r) {
+      return get("/repos/" + USER + "/" + r.name + "/commits?per_page=5").catch(function () { return []; })
+        .then(function (cs) {
+          return cs.map(function (c) {
+            return { sha: c.sha, url: c.html_url, repo: r.name, date: c.commit.author.date, msg: c.commit.message.split("\n")[0] };
+          });
+        });
+    })).then(function (groups) {
+      var commits = [].concat.apply([], groups).sort(function (a, b) { return new Date(b.date) - new Date(a.date); }).slice(0, 6);
+      var d = {
+        repos: repos.map(function (r) { return { name: r.name, url: r.html_url, desc: r.description, lang: r.language, pushed: r.pushed_at }; }),
+        commits: commits
+      };
+      try { localStorage.setItem(KEY, JSON.stringify({ t: Date.now(), d: d })); } catch (e) {}
+      render(d);
+    });
+  }).catch(fail);
+})();
+</script>
+</body>
+</html>
