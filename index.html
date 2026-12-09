@@ -238,8 +238,12 @@
   }
 
   @media (max-width: 860px) {
-    .hero { grid-template-columns: 1fr; gap: 44px; padding-top: 32px; text-align: left; }
-    .portrait { width: 220px; margin-left: 14px; }
+    .hero { grid-template-columns: 1fr; gap: 44px; padding-top: 32px; text-align: center; justify-items: center; }
+    .portrait { width: 220px; margin: 0 auto; }
+    .eyebrow { justify-content: center; }
+    .eyebrow::before { display: none; }
+    .lede { margin: 0 auto; }
+    .hero .cta { justify-content: center; }
     .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .stat:nth-child(2) { border-right: 0; }
     .stat:nth-child(-n+2) { border-bottom: 1px solid var(--surface-hi); }
@@ -253,6 +257,7 @@
   @media (max-width: 560px) {
     .wrap { padding: 0 20px; }
     nav.site ul { display: none; }
+    nav.site { justify-content: center; }
     .tiles, .repos, .interests { grid-template-columns: 1fr; }
     #gh-commits li { grid-template-columns: 1fr auto; }
     #gh-commits .sha { display: none; }
